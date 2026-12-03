@@ -1,0 +1,940 @@
+{
+  "metodologia-para-testing-debugging-y-mantenimiento-multidistro": {
+    "slug": "metodologia-para-testing-debugging-y-mantenimiento-multidistro",
+    "title": "Metodología para testing, debugging y mantenimiento multidistro",
+    "presenter": "José Luis Pérez Martín (Universidad de Málaga)",
+    "aula": "AULA 2_7",
+    "time": "09:15 - 09:35",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/09_15-09_35_Sistemas_Core_Metodolog%C3%ADa_para_testing_debugging_y_mantenimiento/Video-2026-10-28-0912-52-00.04.10.167-00.18.02.000-seg2.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "Metodología para Testing, Debugging y Mantenimiento Multidistro.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/09_15-09_35_Sistemas_Core_Metodolog%C3%ADa_para_testing_debugging_y_mantenimiento/Metodolog%C3%ADa%20para%20Testing%2C%20Debugging%20y%20Mantenimiento%20Multidistro.pdf"
+      },
+      {
+        "format": "pptx",
+        "name": "Metodología para Testing, Debugging y Mantenimiento Multidistro.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/09_15-09_35_Sistemas_Core_Metodolog%C3%ADa_para_testing_debugging_y_mantenimiento/Metodolog%C3%ADa%20para%20Testing%2C%20Debugging%20y%20Mantenimiento%20Multidistro.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "control-de-todo-el-cuerpo-con-ros2-por-manipuladores-moviles": {
+    "slug": "control-de-todo-el-cuerpo-con-ros2-por-manipuladores-moviles",
+    "title": "Control de todo el cuerpo con ROS2 por manipuladores móviles",
+    "presenter": "Łukasz Granat (Robotnik Automation)",
+    "aula": "AULA 2_10",
+    "time": "09:15 - 09:35",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/09_15-09_35_Simulaci%C3%B3n_y_Rob%C3%B3tica_Control_de_todo_el_cuerpo_con_ROS2_por_manipuladores/2026-10-28-0910-47-00.04.19.760-00.22.08.680-seg2.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSCON_ESPAÑA_2026_Control_unificado_con_ROS_2_para_manipuladores_móviles_Łukasz Granat.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/09_15-09_35_Simulaci%C3%B3n_y_Rob%C3%B3tica_Control_de_todo_el_cuerpo_con_ROS2_por_manipuladores/ROSCON_ESPA%C3%91A_2026_Control_unificado_con_ROS_2_para_manipuladores_m%C3%B3viles_%C5%81ukasz%20Granat.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "easynav-en-2026-nuevas-capacidades-y-evolucion": {
+    "slug": "easynav-en-2026-nuevas-capacidades-y-evolucion",
+    "title": "EasyNav en 2026: nuevas capacidades y evolución",
+    "presenter": "Francisco Martín Rico, Francisco Miguel Moreno, Juan Sebastián Cely, José Miguel Guerrero, Esther Aguado y Miguel de Miguel (Universidad Rey Juan Carlos)",
+    "aula": "AULA 2_11",
+    "time": "09:15 - 09:35",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/09_15-09_35_Navegaci%C3%B3n_y_Control_EasyNav_en_2026_nuevas_capacidades_y_evoluci%C3%B3n/Video2026-10-28-0913-03-edit-00.02.00.000-00.22.30.000-seg2.mp4",
+    "presentations": [],
+    "web_url": ""
+  },
+  "ros-sin-rodeos-desarrollo-nativo-en-c-para-robotica": {
+    "slug": "ros-sin-rodeos-desarrollo-nativo-en-c-para-robotica",
+    "title": "ROS sin rodeos: Desarrollo nativo en C++ para robótica",
+    "presenter": "Daniel Manzaneque, Carlos Zoido, Diego Rodriguez-Losada (JFrog)",
+    "aula": "AULA 2_7",
+    "time": "09:35 - 09:55",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/09_35-09_55_Sistemas_Core_ROS_sin_rodeos_Desarrollo_nativo_en_C%2B%2B/Video2026-10-28-0913-03-edit-00.25.10.000-00.42.10.000-seg4.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "RosSinRodeos_Daniel Manzaneque.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/09_35-09_55_Sistemas_Core_ROS_sin_rodeos_Desarrollo_nativo_en_C%2B%2B/RosSinRodeos_Daniel%20Manzaneque.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "sensores-tactiles-en-ros-2-feedback-simulacion-y-aprendizaje": {
+    "slug": "sensores-tactiles-en-ros-2-feedback-simulacion-y-aprendizaje",
+    "title": "Sensores táctiles en ROS 2: feedback, simulación y aprendizaje",
+    "presenter": "Mario Cavero Vidal (Eurecat y University of Luxembourg)",
+    "aula": "AULA 2_10",
+    "time": "09:35 - 09:55",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/09_35-09_55_Simulaci%C3%B3n_y_Rob%C3%B3tica_Sensores_t%C3%A1ctiles_en_ROS_2_feedback_simulaci%C3%B3n/2026-10-28-0910-47-00.22.08.680-01.32.01.000-00.04.24.760-00.23.14.640-seg2.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "roscon_2.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/09_35-09_55_Simulaci%C3%B3n_y_Rob%C3%B3tica_Sensores_t%C3%A1ctiles_en_ROS_2_feedback_simulaci%C3%B3n/roscon_2.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "lambkin-benchmarking-reproducible-de-slam-en-ros-2": {
+    "slug": "lambkin-benchmarking-reproducible-de-slam-en-ros-2",
+    "title": "LAMBKIN: Benchmarking reproducible de SLAM en ROS 2",
+    "presenter": "Xavier Ruiz Vilda, María Teresa Ortega Trigueros (Ekumen)",
+    "aula": "AULA 2_11",
+    "time": "09:35 - 09:55",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/09_35-09_55_Navegaci%C3%B3n_y_Control_LAMBKIN_Benchmarking_reproducible_de_SLAM_en_ROS_2/Video-2026-10-28-0912-52-00.28.01.167-00.46.46.167-seg4.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "LAMBKIN · ROSCon España 2026.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/09_35-09_55_Navegaci%C3%B3n_y_Control_LAMBKIN_Benchmarking_reproducible_de_SLAM_en_ROS_2/LAMBKIN%20%C2%B7%20ROSCon%20Espa%C3%B1a%202026.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "caso-practico-de-automatizacion-de-campanas-de-prospeccion-geofisica": {
+    "slug": "caso-practico-de-automatizacion-de-campanas-de-prospeccion-geofisica",
+    "title": "Caso práctico de automatización de campañas de prospección geofísica",
+    "presenter": "Raquel Julia Ros (Robotnik Automation)",
+    "aula": "AULA 2_7",
+    "time": "09:55 - 10:15",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/09_55-10_15_Sistemas_Core_Caso_pr%C3%A1ctico_de_automatizaci%C3%B3n_de_prospecci%C3%B3n_geof%C3%ADsica/Video2026-10-28-0913-03-edit-00.44.00.000-00.59.10.000-seg6.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "2_ROSCON2026-Campaña de prospeccion geofisica-Raquel Julia Ros.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/09_55-10_15_Sistemas_Core_Caso_pr%C3%A1ctico_de_automatizaci%C3%B3n_de_prospecci%C3%B3n_geof%C3%ADsica/2_ROSCON2026-Campa%C3%B1a%20de%20prospeccion%20geofisica-Raquel%20Julia%20Ros.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "arquitectura-modular-para-la-manipulacion-en-entornos-no-estructurados": {
+    "slug": "arquitectura-modular-para-la-manipulacion-en-entornos-no-estructurados",
+    "title": "Arquitectura modular para la manipulación en entornos no estructurados",
+    "presenter": "Alberto San Miguel (Eurecat), Pol Ramón (UPC), Arnau Boix (Eurecat), Oriol Ruiz (UPC), Andrés Alberto Castro (UPC), Isiah Zaplana (UPC), Jan Rosell (UPC), Raúl Suárez (UPC), Néstor García (Eurecat)",
+    "aula": "AULA 2_10",
+    "time": "09:55 - 10:15",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/09_55-10_15_Simulaci%C3%B3n_y_Rob%C3%B3tica_Arquitectura_modular_para_manipulaci%C3%B3n_en_entornos/2026-10-28-0910-47-00.22.08.680-01.32.01.000-00.25.47.880-00.46.01.960-seg4.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSCON26_ArquitecturaModularManipulacion (1).pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/09_55-10_15_Simulaci%C3%B3n_y_Rob%C3%B3tica_Arquitectura_modular_para_manipulaci%C3%B3n_en_entornos/ROSCON26_ArquitecturaModularManipulacion%20%281%29.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "tinca-control-nativo-de-ros-2-en-el-movil": {
+    "slug": "tinca-control-nativo-de-ros-2-en-el-movil",
+    "title": "Tinca: control nativo de ROS 2 en el móvil",
+    "presenter": "Benjamín Arratia (Auri Labs / UPV)",
+    "aula": "AULA 2_11",
+    "time": "09:55 - 10:15",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/09_55-10_15_Navegaci%C3%B3n_y_Control_Tinca_control_nativo_de_ROS_2_en_el_m%C3%B3vil/Video-2026-10-28-0912-52-00.48.51.167-01.05.28.250-seg6.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "2026-10-roscon-talk.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/09_55-10_15_Navegaci%C3%B3n_y_Control_Tinca_control_nativo_de_ROS_2_en_el_m%C3%B3vil/2026-10-roscon-talk.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "celula-robotica-para-desmantelamiento-y-refabricacion": {
+    "slug": "celula-robotica-para-desmantelamiento-y-refabricacion",
+    "title": "Célula robótica para desmantelamiento y refabricación",
+    "presenter": "Aitor Ibarguren (Tecnalia)",
+    "aula": "AULA 2_7",
+    "time": "10:15 - 10:35",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/10_15-10_35_Sistemas_Core_C%C3%A9lula_rob%C3%B3tica_para_desmantelamiento_y_refabricaci%C3%B3n/Video-2026-10-28-0912-52-01.08.06.500-01.25.49.000-seg8.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSCon-Valencia-Ibarguren.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/10_15-10_35_Sistemas_Core_C%C3%A9lula_rob%C3%B3tica_para_desmantelamiento_y_refabricaci%C3%B3n/ROSCon-Valencia-Ibarguren.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "teleoperacion-industrial-basada-en-ros-y-vr": {
+    "slug": "teleoperacion-industrial-basada-en-ros-y-vr",
+    "title": "Teleoperación industrial basada en ROS y VR",
+    "presenter": "Manuel Correa Gómez (CATEC)",
+    "aula": "AULA 2_10",
+    "time": "10:15 - 10:35",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/10_15-10_35_Simulaci%C3%B3n_y_Rob%C3%B3tica_Teleoperaci%C3%B3n_industrial_basada_en_ROS_y_VR/2026-10-28-0910-47-00.22.08.680-01.32.01.000-00.49.41.160-01.09.41.680-seg6.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "presentaciónROSCON.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/10_15-10_35_Simulaci%C3%B3n_y_Rob%C3%B3tica_Teleoperaci%C3%B3n_industrial_basada_en_ROS_y_VR/presentaci%C3%B3nROSCON.pdf"
+      },
+      {
+        "format": "pptx",
+        "name": "presentaciónROSCON.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/10_15-10_35_Simulaci%C3%B3n_y_Rob%C3%B3tica_Teleoperaci%C3%B3n_industrial_basada_en_ROS_y_VR/presentaci%C3%B3nROSCON.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "navegando-entre-vinedos-percepcion-lidar-y-control-ackermann-en-ros2": {
+    "slug": "navegando-entre-vinedos-percepcion-lidar-y-control-ackermann-en-ros2",
+    "title": "Navegando entre viñedos: percepción LiDAR y control Ackermann en ROS2",
+    "presenter": "Jose Luis Galán Avilés (Robotnik Automation)",
+    "aula": "AULA 2_11",
+    "time": "10:15 - 10:35",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/10_15-10_35_Navegaci%C3%B3n_y_Control_Navegando_entre_vi%C3%B1edos_percepci%C3%B3n_LiDAR/Video2026-10-28-0913-03-edit-01.07.30.000-01.19.40.000-seg8.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "ROSCon_2026_AgriMate-2.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/10_15-10_35_Navegaci%C3%B3n_y_Control_Navegando_entre_vi%C3%B1edos_percepci%C3%B3n_LiDAR/ROSCon_2026_AgriMate-2.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "de-ros-2-a-produccion-diseno-de-arquitecturas-para-robots-moviles": {
+    "slug": "de-ros-2-a-produccion-diseno-de-arquitecturas-para-robots-moviles",
+    "title": "De ROS 2 a producción: diseño de arquitecturas para robots móviles",
+    "presenter": "Robert Vasquez Zavaleta (Robotnik Automation)",
+    "aula": "AULA 2_7",
+    "time": "10:55 - 11:25",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/10_55-11_25_Sistemas_Core_De_ROS_2_a_producci%C3%B3n_arquitecturas_para_robots_m%C3%B3viles/Video2026-10-28-1057-50-edit-00.07.00.083-00.35.00.083-seg02.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "De ROS2 a producción_ diseño de arquitecturas para robots móviles.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/10_55-11_25_Sistemas_Core_De_ROS_2_a_producci%C3%B3n_arquitecturas_para_robots_m%C3%B3viles/De%20ROS2%20a%20producci%C3%B3n_%20dise%C3%B1o%20de%20arquitecturas%20para%20robots%20m%C3%B3viles.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "sistema-autosupervisado-de-generacion-de-poses-de-agarre-en-simulacion": {
+    "slug": "sistema-autosupervisado-de-generacion-de-poses-de-agarre-en-simulacion",
+    "title": "Sistema autosupervisado de generación de poses de agarre en simulación",
+    "presenter": "Jon Ander Ruiz Martinez, Ander Iriondo Azpiri (Tekniker)",
+    "aula": "AULA 2_10",
+    "time": "10:55 - 11:25",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/10_55-11_25_Simulaci%C3%B3n_y_Rob%C3%B3tica_Sistema_autosupervisado_de_generaci%C3%B3n_de_poses/2026-10-28-1058-47-00.06.02.000-02.27.13.000-00.00.10.080-00.22.32.840-seg02.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "ROSCON26Es - DeteccionPosesAgarreSim.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/10_55-11_25_Simulaci%C3%B3n_y_Rob%C3%B3tica_Sistema_autosupervisado_de_generaci%C3%B3n_de_poses/ROSCON26Es%20-%20DeteccionPosesAgarreSim.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "towards-general-purpose-robots-advancing-intelligence-and-mobility": {
+    "slug": "towards-general-purpose-robots-advancing-intelligence-and-mobility",
+    "title": "Towards General Purpose Robots: Advancing Intelligence and Mobility",
+    "presenter": "Luca Marchionni, Sai Kishor Kothakota (PAL Robotics)",
+    "aula": "AULA 2_11",
+    "time": "10:55 - 11:25",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/10_55-11_25_Navegaci%C3%B3n_y_Control_Towards_General_Purpose_Robots_Advancing_Intelligence/Video-2026-10-28-1058-27-00.06.15.167-00.38.11.832-seg02.mp4",
+    "presentations": [],
+    "web_url": ""
+  },
+  "en-mi-maquina-funciona-y-en-la-tuya-tambien": {
+    "slug": "en-mi-maquina-funciona-y-en-la-tuya-tambien",
+    "title": "En mi máquina funciona... y en la tuya también!",
+    "presenter": "Enric Cervera Mateu (Universitat Jaume I)",
+    "aula": "AULA 2_7",
+    "time": "11:25 - 11:45",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/11_25-11_45_Sistemas_Core_En_mi_m%C3%A1quina_funciona_y_en_la_tuya_tambi%C3%A9n/Video2026-10-28-1057-50-edit-00.37.10.083-00.55.50.083-seg04.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSCon26.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/11_25-11_45_Sistemas_Core_En_mi_m%C3%A1quina_funciona_y_en_la_tuya_tambi%C3%A9n/ROSCon26.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "minicernbot-an-open-validated-educational-platform": {
+    "slug": "minicernbot-an-open-validated-educational-platform",
+    "title": "MiniCERNBot: An Open, Validated Educational Platform",
+    "presenter": "Josep Marín Garcés, Raúl Marín Prades, Pedro J. Sanz Valero, Enric Cervera Mateu, Carlos Veiga Almagro, David Guenter Forkel, Eloise Matheson, Mario Di Castro, Alessandro Masi (Universidad Jaume I de Castellón)",
+    "aula": "AULA 2_10",
+    "time": "11:25 - 11:45",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/11_25-11_45_Simulaci%C3%B3n_y_Rob%C3%B3tica_MiniCERNBot_An_Open_Validated_Educational_Platform/2026-10-28-1058-47-00.06.02.000-02.27.13.000-00.26.18.920-00.40.15.080-seg05.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSCON2026_Minicernbot_Raul_Marin_Prades.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/11_25-11_45_Simulaci%C3%B3n_y_Rob%C3%B3tica_MiniCERNBot_An_Open_Validated_Educational_Platform/ROSCON2026_Minicernbot_Raul_Marin_Prades.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "rbcar-marionetas-y-espectros": {
+    "slug": "rbcar-marionetas-y-espectros",
+    "title": "RBCAR. Marionetas y Espectros.",
+    "presenter": "José Antonio López Palenzuela y Jose Luis Galán Avilés (Robotnik Automation)",
+    "aula": "AULA 2_11",
+    "time": "11:25 - 11:45",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/11_25-11_45_Navegaci%C3%B3n_y_Control_RBCAR_Marionetas_y_Espectros/Video-2026-10-28-1058-27-00.40.16.832-00.55.32.332-seg04.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "ROSCON_HYPERIMAGE.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/11_25-11_45_Navegaci%C3%B3n_y_Control_RBCAR_Marionetas_y_Espectros/ROSCON_HYPERIMAGE.pdf"
+      },
+      {
+        "format": "pdf",
+        "name": "ROSCon_2026_RBCar-1.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/11_25-11_45_Navegaci%C3%B3n_y_Control_RBCAR_Marionetas_y_Espectros/ROSCon_2026_RBCar-1.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "perspectivas-en-integracion-de-sistemas-roboticos-y-plcs-mediante-ros2": {
+    "slug": "perspectivas-en-integracion-de-sistemas-roboticos-y-plcs-mediante-ros2",
+    "title": "Perspectivas en integración de sistemas robóticos y PLCs mediante ROS2",
+    "presenter": "Edwin Daniel Oña; Santiago Martínez de la Casa (Universidad Carlos III de Madrid)",
+    "aula": "AULA 2_7",
+    "time": "11:45 - 12:05",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/11_45-12_05_Sistemas_Core_Integraci%C3%B3n_de_sistemas_rob%C3%B3ticos_y_PLCs_mediante_ROS2/Video2026-10-28-1057-50-edit-00.57.40.083-01.18.30.083-seg06.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "Perspectivas en integración de sistemas robóticos y PLCs mediante ROS2.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/11_45-12_05_Sistemas_Core_Integraci%C3%B3n_de_sistemas_rob%C3%B3ticos_y_PLCs_mediante_ROS2/Perspectivas%20en%20integraci%C3%B3n%20de%20sistemas%20rob%C3%B3ticos%20y%20PLCs%20mediante%20ROS2.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "mireva-entorno-inmersivo-para-aprendizaje-e-interaccion-con-ros-2": {
+    "slug": "mireva-entorno-inmersivo-para-aprendizaje-e-interaccion-con-ros-2",
+    "title": "MIREVA: Entorno inmersivo para aprendizaje e interacción con ROS 2",
+    "presenter": "Marcos Belda Martínez (Universidad Politécnica de València)",
+    "aula": "AULA 2_10",
+    "time": "11:45 - 12:05",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/11_45-12_05_Simulaci%C3%B3n_y_Rob%C3%B3tica_MIREVA_Entorno_inmersivo_para_aprendizaje/2026-10-28-1058-47-00.06.02.000-02.27.13.000-00.59.13.960-01.11.52.120-seg07.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "rls_roscon_es_20260920.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/11_45-12_05_Simulaci%C3%B3n_y_Rob%C3%B3tica_MIREVA_Entorno_inmersivo_para_aprendizaje/rls_roscon_es_20260920.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "domando-tu-flota-ros2-un-enfoque-unificado-para-la-observabilidad": {
+    "slug": "domando-tu-flota-ros2-un-enfoque-unificado-para-la-observabilidad",
+    "title": "Domando tu flota ROS2: Un enfoque unificado para la observabilidad",
+    "presenter": "Víctor Massagué y Sergi Grau (INSAION)",
+    "aula": "AULA 2_11",
+    "time": "11:45 - 12:05",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/11_45-12_05_Navegaci%C3%B3n_y_Control_Domando_tu_flota_ROS2_enfoque_unificado/Video-2026-10-28-1058-27-00.57.16.500-01.15.17.750-seg06.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "INSAION - ROSCon Spain 2026 ppt.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/11_45-12_05_Navegaci%C3%B3n_y_Control_Domando_tu_flota_ROS2_enfoque_unificado/INSAION%20-%20ROSCon%20Spain%202026%20ppt.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "mind-the-gap-puente-entre-genesis-y-ros2": {
+    "slug": "mind-the-gap-puente-entre-genesis-y-ros2",
+    "title": "Mind the gap: puente entre Genesis y ROS2",
+    "presenter": "Francisco Blanco Esquivel (Tecnalia)",
+    "aula": "AULA 2_7",
+    "time": "12:05 - 12:25",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/12_05-12_25_Sistemas_Core_Mind_the_gap_puente_entre_Genesis_y_ROS2/Video2026-10-28-1057-50-edit-01.20.10.083-01.37.40.083-seg08.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "Mind the Gap_ Genesis ROS.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/12_05-12_25_Sistemas_Core_Mind_the_gap_puente_entre_Genesis_y_ROS2/Mind%20the%20Gap_%20Genesis%20ROS.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "rewire-bridge-closing-the-gap-between-ros-2-and-rerun": {
+    "slug": "rewire-bridge-closing-the-gap-between-ros-2-and-rerun",
+    "title": "Rewire Bridge: closing the gap between ROS 2 and Rerun",
+    "presenter": "Alvaro Joaquín Goana (Universidad Politécnica de Madrid)",
+    "aula": "AULA 2_10",
+    "time": "12:05 - 12:25",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/12_05-12_25_Simulaci%C3%B3n_y_Rob%C3%B3tica_Rewire_Bridge_closing_the_gap_between_ROS_2_and_Rerun/2026-10-28-1058-47-00.06.02.000-02.27.13.000-01.14.37.480-01.32.26.800-seg09.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "rewire-bridge.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/12_05-12_25_Simulaci%C3%B3n_y_Rob%C3%B3tica_Rewire_Bridge_closing_the_gap_between_ROS_2_and_Rerun/rewire-bridge.pdf"
+      }
+    ],
+    "web_url": "https://roscones26.rewire.run"
+  },
+  "validacion-de-controladores-de-path-following-en-asv-con-ros-2": {
+    "slug": "validacion-de-controladores-de-path-following-en-asv-con-ros-2",
+    "title": "Validación de controladores de path following en ASV con ROS 2",
+    "presenter": "Manuel Eduardo Gantiva Osorio, Guillermo Bejarano, Pablo Millan, Erlend M. Coates (Universidad Loyola Andalucía)",
+    "aula": "AULA 2_11",
+    "time": "12:05 - 12:25",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/12_05-12_25_Navegaci%C3%B3n_y_Control_Validaci%C3%B3n_de_controladores_path_following_en_ASV/Video-2026-10-28-1058-27-01.15.38.582-01.34.44.417-seg08.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "ROSCon 2026.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/12_05-12_25_Navegaci%C3%B3n_y_Control_Validaci%C3%B3n_de_controladores_path_following_en_ASV/ROSCon%202026.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "agentes-llm-en-ros-2-tareas-flexibles-ejecucion-determinista": {
+    "slug": "agentes-llm-en-ros-2-tareas-flexibles-ejecucion-determinista",
+    "title": "Agentes LLM en ROS 2: tareas flexibles, ejecución determinista",
+    "presenter": "Silvia Izquierdo Badiola y Aaron Verdaguer Gonzalez (Eurecat)",
+    "aula": "AULA 2_7",
+    "time": "14:30 - 14:50",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/14_30-14_50_Inteligencia_Artificial_Agentes_LLM_en_ROS_2_tareas_flexibles/Video2026-10-28-1430-04-edit-00.01.10.000-00.19.50.000-seg2.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "roscon2026_llm_task_planning_v2.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/14_30-14_50_Inteligencia_Artificial_Agentes_LLM_en_ROS_2_tareas_flexibles/roscon2026_llm_task_planning_v2.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "mission-phoenyx-ros2-en-competicion-universitaria": {
+    "slug": "mission-phoenyx-ros2-en-competicion-universitaria",
+    "title": "Mission PHOENYX: ROS2 en competición universitaria",
+    "presenter": "Elena Villalba Aguilera (Universidad Politécnica de Cataluña)",
+    "aula": "AULA 2_10",
+    "time": "14:30 - 14:50",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/14_30-14_50_Rob%C3%B3tica_Aplicada_Mission_PHOENYX_ROS2_en_competici%C3%B3n_universitaria/2026-10-28-1425-37-00.06.07.400-00.22.13.120-seg2.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "3. Presentación - Mission Phoenyx.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/14_30-14_50_Rob%C3%B3tica_Aplicada_Mission_PHOENYX_ROS2_en_competici%C3%B3n_universitaria/3.%20Presentaci%C3%B3n%20-%20Mission%20Phoenyx.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "del-prototipo-al-circuito-racing-autonomo-a-escala-en-ros2": {
+    "slug": "del-prototipo-al-circuito-racing-autonomo-a-escala-en-ros2",
+    "title": "Del Prototipo al Circuito: Racing Autónomo a Escala en ROS2",
+    "presenter": "Santiago Montiel Marín (Universidad de Alcalá)",
+    "aula": "AULA 2_11",
+    "time": "14:30 - 14:50",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/14_30-14_50_Navegaci%C3%B3n_y_Control_Del_Prototipo_al_Circuito_Racing_Aut%C3%B3nomo_a_Escala/Video-2026-10-28-1430-40-00.00.00.166-00.21.09.250-seg02.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "Slides_ROSConSpain2026.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/14_30-14_50_Navegaci%C3%B3n_y_Control_Del_Prototipo_al_Circuito_Racing_Aut%C3%B3nomo_a_Escala/Slides_ROSConSpain2026.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "oricf-pipelines-de-ia-multimodal-para-robots-con-ros2": {
+    "slug": "oricf-pipelines-de-ia-multimodal-para-robots-con-ros2",
+    "title": "ORICF: pipelines de IA multimodal para robots con ROS2",
+    "presenter": "Andrés Meseguer Valenzuela (ITI)",
+    "aula": "AULA 2_7",
+    "time": "14:50 - 15:10",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/14_50-15_10_Inteligencia_Artificial_ORICF_pipelines_de_IA_multimodal_para_robots/Video2026-10-28-1430-04-edit-00.21.40.000-00.37.00.000-seg4.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "slidesORICF.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/14_50-15_10_Inteligencia_Artificial_ORICF_pipelines_de_IA_multimodal_para_robots/slidesORICF.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "roboligo-la-forma-facil-de-trabajar-con-tu-robot": {
+    "slug": "roboligo-la-forma-facil-de-trabajar-con-tu-robot",
+    "title": "roboligo: la forma fácil de trabajar con tu robot",
+    "presenter": "Juan Sebastián Cely Gutiérrez (Universidad Rey Juan Carlos)",
+    "aula": "AULA 2_10",
+    "time": "14:50 - 15:10",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/14_50-15_10_Rob%C3%B3tica_Aplicada_roboligo_la_forma_f%C3%A1cil_de_trabajar_con_tu_robot/2026-10-28-1425-37-00.25.25.000-00.45.08.040-seg4.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "roboligo la forma fácil de trabajar con tu robot.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/14_50-15_10_Rob%C3%B3tica_Aplicada_roboligo_la_forma_f%C3%A1cil_de_trabajar_con_tu_robot/roboligo%20la%20forma%20f%C3%A1cil%20de%20trabajar%20con%20tu%20robot.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "uwbpx4sim-simulador-de-sensores-uwb-para-sistemas-multi-robot": {
+    "slug": "uwbpx4sim-simulador-de-sensores-uwb-para-sistemas-multi-robot",
+    "title": "UWBPX4Sim: simulador de sensores UWB para sistemas multi-robot",
+    "presenter": "Andrés Martínez Silva, David Alejo Teissière (Universidad de Sevilla)",
+    "aula": "AULA 2_11",
+    "time": "14:50 - 15:10",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/14_50-15_10_Navegaci%C3%B3n_y_Control_UWBPX4Sim_simulador_sensores_UWB_multi_robot/Video-2026-10-28-1430-40-00.23.12.917-00.41.16.250-seg04.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "UWBPX4Sim – ROSCon.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/14_50-15_10_Navegaci%C3%B3n_y_Control_UWBPX4Sim_simulador_sensores_UWB_multi_robot/UWBPX4Sim%20%E2%80%93%20ROSCon.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "integrando-nav2-con-agentes-llm-del-lenguaje-natural-a-navigatetopose": {
+    "slug": "integrando-nav2-con-agentes-llm-del-lenguaje-natural-a-navigatetopose",
+    "title": "Integrando Nav2 con Agentes LLM: Del Lenguaje Natural a NavigateToPose",
+    "presenter": "Pau Reverté (Eurecat)",
+    "aula": "AULA 2_7",
+    "time": "15:10 - 15:30",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/15_10-15_30_Inteligencia_Artificial_Integrando_Nav2_con_Agentes_LLM_NavigateToPose/Video2026-10-28-1430-04-edit-00.38.30.000-00.51.00.000-seg6.mp4",
+    "presentations": [],
+    "web_url": ""
+  },
+  "robotizacion-de-una-pala-cargadora-autonoma-con-ros2": {
+    "slug": "robotizacion-de-una-pala-cargadora-autonoma-con-ros2",
+    "title": "Robotización de una pala cargadora autónoma con ROS2",
+    "presenter": "María Teresa Lázaro (Instituto Tecnológico de Aragón)",
+    "aula": "AULA 2_10",
+    "time": "15:10 - 15:30",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/15_10-15_30_Rob%C3%B3tica_Aplicada_Robotizaci%C3%B3n_de_una_pala_cargadora_aut%C3%B3noma_con_ROS2/2026-10-28-1425-37-00.46.18.360-01.03.22.760-seg6.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "20261028-ROSCON.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/15_10-15_30_Rob%C3%B3tica_Aplicada_Robotizaci%C3%B3n_de_una_pala_cargadora_aut%C3%B3noma_con_ROS2/20261028-ROSCON.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "db-tsdf-mapeado-volumetrico-denso-en-tiempo-real-con-cpu": {
+    "slug": "db-tsdf-mapeado-volumetrico-denso-en-tiempo-real-con-cpu",
+    "title": "DB-TSDF: mapeado volumétrico denso en tiempo real con CPU",
+    "presenter": "José E. Maese, Luis Merino, Fernando Caballero (Universidad Pablo de Olavide)",
+    "aula": "AULA 2_11",
+    "time": "15:10 - 15:20",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/15_10-15_20_Navegaci%C3%B3n_y_Control_DB_TSDF_mapeado_volum%C3%A9trico_denso_en_tiempo_real/Video-2026-10-28-1430-40-00.43.00.417-00.51.20.417-seg06.mp4",
+    "presentations": [],
+    "web_url": ""
+  },
+  "swarmlink-soporte-para-coordinacion-multi-robot-distribuida-en-ros-2": {
+    "slug": "swarmlink-soporte-para-coordinacion-multi-robot-distribuida-en-ros-2",
+    "title": "SwarmLink: soporte para coordinación multi-robot distribuida en ROS 2",
+    "presenter": "Guillermo García Patiño Lenza (Universidad Politécnica de Madrid)",
+    "aula": "AULA 2_11",
+    "time": "15:20 - 15:30",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/15_20-15_30_Navegaci%C3%B3n_y_Control_SwarmLink_soporte_coordinaci%C3%B3n_multi_robot/Video-2026-10-28-1430-40-00.53.04.582-01.02.26.832-seg08.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "SwarmLink_ soporte para coordinación multi-robot distribuida en ROS 2.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/15_20-15_30_Navegaci%C3%B3n_y_Control_SwarmLink_soporte_coordinaci%C3%B3n_multi_robot/SwarmLink_%20soporte%20para%20coordinaci%C3%B3n%20multi-robot%20distribuida%20en%20ROS%202.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "agenticai-navegacion-y-manipulacion-autonoma-con-agentes-ia-en-kairos": {
+    "slug": "agenticai-navegacion-y-manipulacion-autonoma-con-agentes-ia-en-kairos",
+    "title": "AgenticAI: Navegación y Manipulación Autónoma con Agentes IA en Kairos",
+    "presenter": "Joel Ramos Beltrán (Robotnik Automation)",
+    "aula": "AULA 2_7",
+    "time": "15:30 - 15:50",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/15_30-15_50_Inteligencia_Artificial_AgenticAI_Navegaci%C3%B3n_y_Manipulaci%C3%B3n_Aut%C3%B3noma/Video2026-10-28-1430-04-edit-01.00.20.000-01.17.50.000-seg8.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "AgenticAI_ROSCon.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/15_30-15_50_Inteligencia_Artificial_AgenticAI_Navegaci%C3%B3n_y_Manipulaci%C3%B3n_Aut%C3%B3noma/AgenticAI_ROSCon.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "ros-en-i-d-aplicada-lecciones-desde-proyectos-industriales-moviles-y-h": {
+    "slug": "ros-en-i-d-aplicada-lecciones-desde-proyectos-industriales-moviles-y-h",
+    "title": "ROS en I+D aplicada: lecciones desde proyectos industriales, móviles y humanoides",
+    "presenter": "Cesar Gutierrez Aparicio (Leitat)",
+    "aula": "AULA 2_10",
+    "time": "15:30 - 15:50",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/15_30-15_50_Rob%C3%B3tica_Aplicada_ROS_en_ID_aplicada_lecciones_desde_proyectos/2026-10-28-1425-37-01.04.33.360-01.15.43.400-seg8.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "ROSCon_2026_ROS_IDi_aplicada.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/15_30-15_50_Rob%C3%B3tica_Aplicada_ROS_en_ID_aplicada_lecciones_desde_proyectos/ROSCon_2026_ROS_IDi_aplicada.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "openrobops-the-open-operations-layer-for-ros-fleets": {
+    "slug": "openrobops-the-open-operations-layer-for-ros-fleets",
+    "title": "OpenRobOps: The open operations layer for ROS fleets",
+    "presenter": "Hernan Badenes (InOrbit), Eduardo Munera (Deliverance)",
+    "aula": "AULA 2_11",
+    "time": "15:30 - 15:50",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/15_30-15_50_Middleware_Gesti%C3%B3n_Flotas_OpenRobOps_The_open_operations_layer_for_ROS_fleets/Video-2026-10-28-1430-40-01.04.11.000-01.21.11.000-seg10.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "OpenRobOps_ROSCon_Spain_2026_final.pptx.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/15_30-15_50_Middleware_Gesti%C3%B3n_Flotas_OpenRobOps_The_open_operations_layer_for_ROS_fleets/OpenRobOps_ROSCon_Spain_2026_final.pptx.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "lio-replicable-docker-y-cross-compilation": {
+    "slug": "lio-replicable-docker-y-cross-compilation",
+    "title": "LIO Replicable: Docker y Cross-Compilation",
+    "presenter": "Juan Camilo Angarita Noriega, Enric Cervera, Raúl Marin y Ángel Del Póbil (Universitat Jaume I)",
+    "aula": "AULA 2_7",
+    "time": "12:35-12:45",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/12_35-12_45_10-minute_Talks_LIO_Replicable_Docker_y_Cross_Compilation/Video2026-10-28-1057-50-edit-01.40.50.083-01.47.50.311-seg10.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "LIO_Replicable_ROSCon2026.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/12_35-12_45_10-minute_Talks_LIO_Replicable_Docker_y_Cross_Compilation/LIO_Replicable_ROSCon2026.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "elease-ros-robot-una-herramienta-para-automatizar-releases-con-bloom": {
+    "slug": "elease-ros-robot-una-herramienta-para-automatizar-releases-con-bloom",
+    "title": "elease-ros-robot: una herramienta para automatizar releases con bloom",
+    "presenter": "Esteve Fernández",
+    "aula": "AULA 2_7",
+    "time": "12:45-12:55",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/12_45-12_55_10-minute_Talks_elease_ros_robot_automatizar_releases_con_bloom/Video2026-10-28-1057-50-edit-01.49.40.083-01.58.40.083-seg12.mp4",
+    "presentations": [],
+    "web_url": ""
+  },
+  "ciberseguridad-en-ros2-sros2-en-moviles": {
+    "slug": "ciberseguridad-en-ros2-sros2-en-moviles",
+    "title": "Ciberseguridad en ROS2: SROS2 en móviles",
+    "presenter": "Irene Mejía, Enric Cervera y Raúl Marín",
+    "aula": "AULA 2_7",
+    "time": "12:55-13:05",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/12_55-13_05_10-minute_Talks_Ciberseguridad_en_ROS2_SROS2_en_m%C3%B3viles/Video2026-10-28-1057-50-edit-01.59.50.083-02.08.40.083-seg14.mp4",
+    "presentations": [
+      {
+        "format": "html",
+        "name": "presentacion_ROSCon.html",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/12_55-13_05_10-minute_Talks_Ciberseguridad_en_ROS2_SROS2_en_m%C3%B3viles/presentacion_ROSCon.html"
+      }
+    ],
+    "web_url": ""
+  },
+  "integracion-de-politicas-de-conduccion-vlm-rl-estables-clg-smooth-en-r": {
+    "slug": "integracion-de-politicas-de-conduccion-vlm-rl-estables-clg-smooth-en-r",
+    "title": "Integración de Políticas de Conducción VLM-RL Estables (CLG-Smooth) en ROS 2 mediante simulación en CARLA",
+    "presenter": "Gabriela Cordova (Universidad Carlos III de Madrid)",
+    "aula": "AULA 2_7",
+    "time": "13:05-13:15",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/13_05-13_15_10-minute_Talks_Pol%C3%ADticas_de_Conducci%C3%B3n_VLM_RL_Estables_en_CARLA/Video2026-10-28-1057-50-edit-02.09.57.916-02.19.17.916-seg16.mp4",
+    "presentations": [],
+    "web_url": ""
+  },
+  "ia-aplicada-en-ros-2-con-vulcanai-y-vulcanexus-hri": {
+    "slug": "ia-aplicada-en-ros-2-con-vulcanai-y-vulcanexus-hri",
+    "title": "IA aplicada en ROS 2 con VulcanAI y Vulcanexus HRI",
+    "presenter": "Raúl Sánchez-Mateos Lizano (eProsima)",
+    "aula": "AULA 2_7",
+    "time": "13:15-13:30",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/13_15-13_30_10-minute_Talks_IA_aplicada_en_ROS_2_con_VulcanAI_y_Vulcanexus/Video2026-10-28-1057-50-edit-02.20.47.916-02.33.17.916-seg18.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "ROSCon_Espana_2026-Raul_Sanchez_Mateos.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/13_15-13_30_10-minute_Talks_IA_aplicada_en_ROS_2_con_VulcanAI_y_Vulcanexus/ROSCon_Espana_2026-Raul_Sanchez_Mateos.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "desarrollo-y-rosificacion-vehiculo-6x6-forestal": {
+    "slug": "desarrollo-y-rosificacion-vehiculo-6x6-forestal",
+    "title": "Desarrollo y rosificación: vehículo 6x6 forestal",
+    "presenter": "Adrian Salazar, Manuel Sanchez, Lorena Sainz, Jorge Alcalde, David Peña (Instituto Tecnológico de Castilla y León)",
+    "aula": "AULA 2_10",
+    "time": "12:35-12:45",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/12_35-12_45_10-minute_Talks_Desarrollo_y_rosificaci%C3%B3n_veh%C3%ADculo_6x6_forestal/2026-10-28-1058-47-00.06.02.000-02.27.13.000-01.34.21.120-01.44.07.240-seg11.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSConEs26Forestal6x6_Manuel_Sanchez_Montero.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/12_35-12_45_10-minute_Talks_Desarrollo_y_rosificaci%C3%B3n_veh%C3%ADculo_6x6_forestal/ROSConEs26Forestal6x6_Manuel_Sanchez_Montero.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "del-rosbag-al-robot-maquinas-de-estados-con-stateflow": {
+    "slug": "del-rosbag-al-robot-maquinas-de-estados-con-stateflow",
+    "title": "Del rosbag al robot: máquinas de estados con Stateflow",
+    "presenter": "Jennifer J. Gago Muñoz (MathWorks)",
+    "aula": "AULA 2_10",
+    "time": "12:45-12:55",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/12_45-12_55_10-minute_Talks_Del_rosbag_al_robot_m%C3%A1quinas_de_estados_con_Stateflow/2026-10-28-1058-47-00.06.02.000-02.27.13.000-01.45.41.960-01.55.43.240-seg13.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "MathWorks_ROSConES2026_Jennifer_Gago_Munoz.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/12_45-12_55_10-minute_Talks_Del_rosbag_al_robot_m%C3%A1quinas_de_estados_con_Stateflow/MathWorks_ROSConES2026_Jennifer_Gago_Munoz.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "deploying-ros-2-in-railway-robotics-fortis": {
+    "slug": "deploying-ros-2-in-railway-robotics-fortis",
+    "title": "Deploying ROS 2 in Railway Robotics: FORTIS",
+    "presenter": "Carlos Jorge Suárez Meyer (Robotnik Automation)",
+    "aula": "AULA 2_10",
+    "time": "12:55-13:05",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/12_55-13_05_10-minute_Talks_Deploying_ROS_2_in_Railway_Robotics_FORTIS/2026-10-28-1058-47-00.06.02.000-02.27.13.000-01.57.09.120-02.08.05.480-seg15.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSCon v4 (1).pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/12_55-13_05_10-minute_Talks_Deploying_ROS_2_in_Railway_Robotics_FORTIS/ROSCon%20v4%20%281%29.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "regal-explicaciones-accesibles-y-confiables-para-robots-con-ros": {
+    "slug": "regal-explicaciones-accesibles-y-confiables-para-robots-con-ros",
+    "title": "REGAL: Explicaciones Accesibles y Confiables para Robots con ROS",
+    "presenter": "Vicente Barreiro Serrano; Francisco Javier Rodríguez Lera (Universidad de León)",
+    "aula": "AULA 2_10",
+    "time": "13:05-13:15",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/13_05-13_15_10-minute_Talks_REGAL_Explicaciones_Accesibles_y_Confiables_para_Robots/2026-10-28-1058-47-00.06.02.000-02.27.13.000-02.09.22.760-02.20.52.520-seg17.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "REGAL__ROSCon_ES_2026_Vicente Barreiro_Serrano.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/13_05-13_15_10-minute_Talks_REGAL_Explicaciones_Accesibles_y_Confiables_para_Robots/REGAL__ROSCon_ES_2026_Vicente%20Barreiro_Serrano.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "hay-vida-fuera-de-ubuntu": {
+    "slug": "hay-vida-fuera-de-ubuntu",
+    "title": "¿Hay vida fuera de Ubuntu?",
+    "presenter": "Francisco Miguel Moreno Olivo (Universidad Rey Juan Carlos)",
+    "aula": "AULA 2_11",
+    "time": "12:35-12:45",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/12_35-12_45_10-minute_Talks_Hay_vida_fuera_de_Ubuntu/Video-2026-10-28-1058-27-01.38.54.417-01.49.18.417-seg10.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "roscon26_slides_vida_mas_alla_de_ubuntu.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/12_35-12_45_10-minute_Talks_Hay_vida_fuera_de_Ubuntu/roscon26_slides_vida_mas_alla_de_ubuntu.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "auto-deteccion-modular-de-hardware-en-tiago-pro-y-kangaroo": {
+    "slug": "auto-deteccion-modular-de-hardware-en-tiago-pro-y-kangaroo",
+    "title": "Auto-detección modular de hardware en TIAGo Pro y Kangaroo",
+    "presenter": "Noel Jiménez García (PAL Robotics)",
+    "aula": "AULA 2_11",
+    "time": "12:45-12:55",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/12_45-12_55_10-minute_Talks_Auto_detecci%C3%B3n_modular_de_hardware_en_TIAGo/Video-2026-10-28-1058-27-01.50.20.917-01.56.55.667-seg12.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "2026-10-28 ROSCon Valencia - [Noel] Robot Reflection.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/12_45-12_55_10-minute_Talks_Auto_detecci%C3%B3n_modular_de_hardware_en_TIAGo/2026-10-28%20ROSCon%20Valencia%20-%20%5BNoel%5D%20Robot%20Reflection.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "cartifactory-entorno-experimental-de-industria-5-0": {
+    "slug": "cartifactory-entorno-experimental-de-industria-5-0",
+    "title": "CARTIFactory: entorno experimental de Industria 5.0",
+    "presenter": "Fernando Frontela Encinas (CARTIF)",
+    "aula": "AULA 2_11",
+    "time": "12:55-13:05",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/12_55-13_05_10-minute_Talks_CARTIFactory_entorno_experimental_de_Industria_5.0/Video-2026-10-28-1058-27-01.57.37.332-02.05.57.332-seg14.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "ROSCon26-España-Charla_CARTIF.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/12_55-13_05_10-minute_Talks_CARTIFactory_entorno_experimental_de_Industria_5.0/ROSCon26-Espa%C3%B1a-Charla_CARTIF.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "integracion-de-hardware-y-ros-para-cuadrupedos-contraincendios": {
+    "slug": "integracion-de-hardware-y-ros-para-cuadrupedos-contraincendios",
+    "title": "Integración de hardware y ROS para cuadrúpedos contraincendios",
+    "presenter": "Adrian Salazar, Andres Galeote, Miguel Angulo, Lorena Sainz (Instituto Tecnológico de Castilla y León)",
+    "aula": "AULA 2_11",
+    "time": "13:05-13:15",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/13_05-13_15_10-minute_Talks_Integraci%C3%B3n_de_hardware_y_ROS_cuadr%C3%BApedos/Video-2026-10-28-1058-27-02.06.39.000-02.13.56.500-seg16.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "Presentacion2026_Andres_Galeote_Luque.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/13_05-13_15_10-minute_Talks_Integraci%C3%B3n_de_hardware_y_ROS_cuadr%C3%BApedos/Presentacion2026_Andres_Galeote_Luque.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "uso-de-grafos-de-conocimiento-para-la-manipulacion-robotica-en-ros-2": {
+    "slug": "uso-de-grafos-de-conocimiento-para-la-manipulacion-robotica-en-ros-2",
+    "title": "Uso de Grafos de Conocimiento para la Manipulación Robótica en ROS 2",
+    "presenter": "Oriol Ruiz-Celada, Rajahram Subramanya Ganes, Dionysia Kolla, Jan Rosell (Universidad Politécnica de Cataluña)",
+    "aula": "AULA 2_7",
+    "time": "17:10-17:23",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/17_10-17_23_10-minute_Talks_2_Uso_de_Grafos_de_Conocimiento_para_Manipulaci%C3%B3n/Video2026-10-28-1707-31-edit-00.02.30.083-00.13.00.083-seg2.mp4",
+    "presentations": [],
+    "web_url": ""
+  },
+  "roboasis-un-perro-guia-que-no-es-solo-guia": {
+    "slug": "roboasis-un-perro-guia-que-no-es-solo-guia",
+    "title": "Roboasis: Un perro guía que no es sólo guía",
+    "presenter": "José Antonio López Palenzuela (Robotnik Automation)",
+    "aula": "AULA 2_7",
+    "time": "17:23-17:36",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/17_23-17_36_10-minute_Talks_2_Roboasis_Un_perro_gu%C3%ADa_que_no_es_s%C3%B3lo_gu%C3%ADa/Video2026-10-28-1707-31-edit-00.14.20.083-00.23.40.083-seg4.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "ROSCON_ROBOASIS.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/17_23-17_36_10-minute_Talks_2_Roboasis_Un_perro_gu%C3%ADa_que_no_es_s%C3%B3lo_gu%C3%ADa/ROSCON_ROBOASIS.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "simulador-de-dinamicas-de-un-cuadricoptero-de-alta-frecuencia-en-ros-2": {
+    "slug": "simulador-de-dinamicas-de-un-cuadricoptero-de-alta-frecuencia-en-ros-2",
+    "title": "Simulador de dinámicas de un cuadricóptero de alta frecuencia en ROS 2",
+    "presenter": "Rafael Pérez Seguí (Universidad Politécnica de Madrid)",
+    "aula": "AULA 2_7",
+    "time": "17:36-17:50",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/17_36-17_50_10-minute_Talks_2_Simulador_de_din%C3%A1micas_de_cuadric%C3%B3ptero_de_alta_frecuencia/Video2026-10-28-1707-31-edit-00.25.00.083-00.37.00.083-seg6.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "Aerostack2_Simulator.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_7/17_36-17_50_10-minute_Talks_2_Simulador_de_din%C3%A1micas_de_cuadric%C3%B3ptero_de_alta_frecuencia/Aerostack2_Simulator.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "navegacion-semantica-en-ros2-del-lenguaje-natural-al-control-autonomo": {
+    "slug": "navegacion-semantica-en-ros2-del-lenguaje-natural-al-control-autonomo",
+    "title": "Navegación semántica en ROS2: del lenguaje natural al control autónomo",
+    "presenter": "Jose Martínez Fajardo (Universidad Pablo de Olavide)",
+    "aula": "AULA 2_10",
+    "time": "17:10-17:20",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/17_10-17_20_10-minute_Talks_2_Navegaci%C3%B3n_sem%C3%A1ntica_en_ROS2_del_lenguaje_natural/2026-10-28-1709-15-00.00.27.800-00.08.43.480-seg2.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "Navegación semántica en ROS2 del lenguaje natural al control autónomo_Jose_Martinez_Fajardo.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/17_10-17_20_10-minute_Talks_2_Navegaci%C3%B3n_sem%C3%A1ntica_en_ROS2_del_lenguaje_natural/Navegaci%C3%B3n%20sem%C3%A1ntica%20en%20ROS2%20del%20lenguaje%20natural%20al%20control%20aut%C3%B3nomo_Jose_Martinez_Fajardo.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "plataforma-web-de-inspeccion-multi-robot-basada-en-ros": {
+    "slug": "plataforma-web-de-inspeccion-multi-robot-basada-en-ros",
+    "title": "Plataforma web de inspección multi-robot basada en ROS",
+    "presenter": "Belen Olalla, Sergio Revilla, Lorena Saiz, Adrian Salazar, Andres Galeote, Manuel Sanchez (Instituto Tecnológico de Castilla y León)",
+    "aula": "AULA 2_10",
+    "time": "17:20-17:30",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/17_20-17_30_10-minute_Talks_2_Plataforma_web_de_inspecci%C3%B3n_multi_robot/2026-10-28-1709-15-00.10.51.520-00.44.21.000-seg4-00.00.00.000-00.10.11.320-seg1.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSCon26_presentacion_ITCL_GESTORWEB_Adrian_Salazar_Gomez.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/17_20-17_30_10-minute_Talks_2_Plataforma_web_de_inspecci%C3%B3n_multi_robot/ROSCon26_presentacion_ITCL_GESTORWEB_Adrian_Salazar_Gomez.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "diseno-e-integracion-de-un-brazo-robotico-asistencial-con-ros-2": {
+    "slug": "diseno-e-integracion-de-un-brazo-robotico-asistencial-con-ros-2",
+    "title": "Diseño e integración de un brazo robótico asistencial con ROS 2",
+    "presenter": "Juan García Rodenas, Jaime Masiá Vañó, Ivan Prats Escuriola, Unai Mollá Caballero, Javier Perez Trujillo, Pau Vallà Giner (Universidad Politécnica de València Campus de Alcoi)",
+    "aula": "AULA 2_10",
+    "time": "17:30-17:40",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/17_30-17_40_10-minute_Talks_2_Dise%C3%B1o_e_integraci%C3%B3n_de_un_brazo_rob%C3%B3tico/2026-10-28-1709-15-00.10.51.520-00.44.21.000-seg4-00.11.42.520-00.21.04.120-seg3.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "FOBOT_ROSCon_2026.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/17_30-17_40_10-minute_Talks_2_Dise%C3%B1o_e_integraci%C3%B3n_de_un_brazo_rob%C3%B3tico/FOBOT_ROSCon_2026.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "robotito-minibot-diferencial-basado-en-esp32-y-micro-ros": {
+    "slug": "robotito-minibot-diferencial-basado-en-esp32-y-micro-ros",
+    "title": "Robotito: Minibot diferencial basado en ESP32 y micro-ROS",
+    "presenter": "Guillermo Martos, Alberto Tudela, José Galeas (Universidad de Málaga)",
+    "aula": "AULA 2_10",
+    "time": "17:40-17:50",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/17_40-17_50_10-minute_Talks_2_Robotito_Minibot_diferencial_basado_en_ESP32/2026-10-28-1709-15-00.10.51.520-00.44.21.000-seg4-00.23.16.920-00.32.29.200-seg5.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSCON_ROBOTITO.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/17_40-17_50_10-minute_Talks_2_Robotito_Minibot_diferencial_basado_en_ESP32/ROSCON_ROBOTITO.pptx"
+      },
+      {
+        "format": "pptx",
+        "name": "ROSCON_ROBOTITO_Guillermo_Martos.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_10/17_40-17_50_10-minute_Talks_2_Robotito_Minibot_diferencial_basado_en_ESP32/ROSCON_ROBOTITO_Guillermo_Martos.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "reacciones-humanas-como-contexto-en-nav2": {
+    "slug": "reacciones-humanas-como-contexto-en-nav2",
+    "title": "Reacciones humanas como contexto en Nav2",
+    "presenter": "Itsasne Presumido Martínez-Conde, Ignacio Fidalgo Astorquia, Nerea Gómez Larrakoetxea, Ignacio Angulo Martínez (Universidad de Deusto)",
+    "aula": "AULA 2_11",
+    "time": "17:23-17:36",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/17_23-17_36_10-minute_Talks_2_Reacciones_humanas_como_contexto_en_Nav2/Video-2026-10-28-1709-45-00.00.00.167-00.06.56.501-seg2.mp4",
+    "presentations": [
+      {
+        "format": "pdf",
+        "name": "ROSCon26_ReaccionesHumanasContexto_Itsasne_Presumido_Martinez.pdf",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/17_23-17_36_10-minute_Talks_2_Reacciones_humanas_como_contexto_en_Nav2/ROSCon26_ReaccionesHumanasContexto_Itsasne_Presumido_Martinez.pdf"
+      }
+    ],
+    "web_url": ""
+  },
+  "ros-2-video-bridge-del-topic-al-enlace-de-video": {
+    "slug": "ros-2-video-bridge-del-topic-al-enlace-de-video",
+    "title": "ROS 2 Video Bridge: del topic al enlace de vídeo",
+    "presenter": "Mouhsine Kassimi Farhaoui (CATEC)",
+    "aula": "AULA 2_11",
+    "time": "17:36-17:43",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/17_36-17_43_10-minute_Talks_2_ROS_2_Video_Bridge_del_topic_al_enlace/Video-2026-10-28-1709-45-00.17.17.501-00.32.11.501-seg4.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "ROSCon_ES_2026_ros2_gst_video_bridge.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/17_36-17_43_10-minute_Talks_2_ROS_2_Video_Bridge_del_topic_al_enlace/ROSCon_ES_2026_ros2_gst_video_bridge.pptx"
+      }
+    ],
+    "web_url": ""
+  },
+  "srnut-llevar-ros-2-a-la-robotica-de-competicion": {
+    "slug": "srnut-llevar-ros-2-a-la-robotica-de-competicion",
+    "title": "srNut: llevar ROS 2 a la robótica de competición",
+    "presenter": "Juan García Rodenas, Jaime Masiá Vañó, Ivan Prats Escuriola, Unai Mollá Caballero, Javier Perez Trujillo, Pau Vallà Giner (Universidad Politécnica de València Campus de Alcoi)",
+    "aula": "AULA 2_11",
+    "time": "17:43-17:50",
+    "video_url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/17_43-17_50_10-minute_Talks_2_srNut_llevar_ROS_2_a_la_rob%C3%B3tica_de_competici%C3%B3n/Video-2026-10-28-1709-45-00.33.55.666-00.42.36.501-seg6.mp4",
+    "presentations": [
+      {
+        "format": "pptx",
+        "name": "SirNut llevar ROS 2 a la robótica de competición · ROSCon 2026.pptx",
+        "url": "https://roscon2026.ai2.upv.es/wp-content/uploads/formularios/Ponencias_Aulas/AULA%202_11/17_43-17_50_10-minute_Talks_2_srNut_llevar_ROS_2_a_la_rob%C3%B3tica_de_competici%C3%B3n/SirNut%20llevar%20ROS%202%20a%20la%20rob%C3%B3tica%20de%20competici%C3%B3n%20%C2%B7%20ROSCon%202026.pptx"
+      }
+    ],
+    "web_url": ""
+  }
+}
